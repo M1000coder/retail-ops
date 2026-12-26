@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Conversion rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Buyers",
+    "default": 214.0
+   },
+   {
+    "label": "Visitors",
+    "default": 1380.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average basket",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 9640.0
+   },
+   {
+    "label": "Transactions",
+    "default": 214.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Items per basket",
+  "unit": "items",
+  "fields": [
+   {
+    "label": "Items sold",
+    "default": 386.0
+   },
+   {
+    "label": "Transactions",
+    "default": 214.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Sales per m\u00b2",
+  "unit": "\u20ac/m\u00b2/month",
+  "fields": [
+   {
+    "label": "Monthly revenue (\u20ac)",
+    "default": 48200.0
+   },
+   {
+    "label": "Shop area (m\u00b2)",
+    "default": 85.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Gross margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 48200.0
+   },
+   {
+    "label": "Cost of goods (\u20ac)",
+    "default": 24100.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Markdown cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Stock value (\u20ac)",
+    "default": 36000.0
+   },
+   {
+    "label": "Markdown (%)",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Rent share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Rent (\u20ac/month)",
+    "default": 2900.0
+   },
+   {
+    "label": "Revenue (\u20ac/month)",
+    "default": 48200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Staff sales per hour",
+  "unit": "\u20ac/hour",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 9640.0
+   },
+   {
+    "label": "Staff hours",
+    "default": 64.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Return rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Returns",
+    "default": 17.0
+   },
+   {
+    "label": "Transactions",
+    "default": 214.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Loyalty member share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Member sales (\u20ac)",
+    "default": 5210.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 9640.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Window stop rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Stopped",
+    "default": 320.0
+   },
+   {
+    "label": "Passed by",
+    "default": 2400.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Break-even daily sales",
+  "unit": "\u20ac/day",
+  "fields": [
+   {
+    "label": "Monthly fixed (\u20ac)",
+    "default": 11800.0
+   },
+   {
+    "label": "Open days",
+    "default": 26.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b/(c/100)"
+ }
+]

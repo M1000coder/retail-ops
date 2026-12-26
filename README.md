@@ -1,30 +1,44 @@
-# Retail Ops
+# 🛍️ Retail Shop Ops Steroid
 
-**Retail Ops for small business — local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.**
+**Footfall, basket and margin for physical shops.**
 
-![Retail Ops](assets/hero.svg)
+Twelve calculators with real business formulas, live results, favourites, copyable summaries, JSON import/export — plus a local **Shop tasks & stock** board to track the real thing. One file, runs entirely in your browser, built for boutiques, concept stores and market stalls who want the number now, not another subscription.
 
-## What it does
+![Retail Shop Ops Steroid](assets/hero.svg)
 
-- Plan and prioritise work without a cloud account.
-- Track items, people, money and deadlines locally.
-- Draft reminders and follow-ups; a human approves before anything is sent.
-- Works offline in the browser; data stays in localStorage on your device.
+## Try it
 
-## Run it
+Open `index.html`, or use the live page: https://m1000coder.github.io/retail-shop-ops-steroid/
 
-Open the GitHub Pages site, or open `index.html` in any modern browser. No build step, no dependencies.
+Pick a tool, type your numbers, read the result. Add entries to the Shop tasks & stock board; everything is remembered on this device only.
 
-## Agents
+## The 12 tools
 
-- **retail-ops-planner** — Plan the day, week and priorities.
-- **retail-ops-tracker** — Track status, stock, money and deadlines.
-- **retail-ops-follow-up** — Draft reminders and follow-up messages for human approval.
+- **Conversion rate** (%)
+- **Average basket** (€)
+- **Items per basket** (items)
+- **Sales per m²** (€/m²/month)
+- **Gross margin** (%)
+- **Markdown cost** (€)
+- **Rent share** (%)
+- **Staff sales per hour** (€/hour)
+- **Return rate** (%)
+- **Loyalty member share** (%)
+- **Window stop rate** (%)
+- **Break-even daily sales** (€/day)
 
-## Topics
+## Inspired by what works, built original
 
-`retail-ops` · `business` · `automation` · `ai-agents` · `local-first` · `offline`
+The functions here — planning, booking, pipeline, occupancy and margin tracking — are the ones that made large business platforms successful. This is an original, local-first take: own name, own code, no affiliation, no account, and your data never leaves your device.
 
-## Licence
+## Honest limits
 
-MIT — see [LICENSE](LICENSE).
+- Estimates from standard formulas and the assumptions shown in each field — verify critical values (money, safety, law, health) before acting.
+- Local-first means no shared multi-user sync, no payments and no automatic reminders; export JSON to back up or move your board.
+- Nothing is uploaded: no tracking, works offline after first load.
+
+## Run the tests
+
+```bash
+node tests/test.js
+```
